@@ -1,11 +1,12 @@
-import video from '../assets/Publicidad_Romance_16_9.mp4';
 import '../styles/HeroSection.css'
+const videoURL = "https://res.cloudinary.com/yexs6p6o/video/upload/v1790008834/Publicidad_Romance_16_9.mp4";
+
 
 const HeroSection = () => {
   return (
     <section className='hero-section'>
-      {/** Renderisamos el video*/}
-     <video className='hero-video' src={video} autoPlay loop controls playsInline />
+     
+     <video className='hero-video' src={videoURL} autoPlay loop controls playsInline />
 
      <div className='hero-overlay' />
 
