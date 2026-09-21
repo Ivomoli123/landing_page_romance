@@ -1,0 +1,23 @@
+@import url('https://fonts.googleapis.com/css2?family=La+Belle+Aurore&family=Oswald:wght@200..700&display=swap');
+@import "tailwindcss";
+
+:root {
+  font-family: "Oswald", sans-serif;
+  color: #9f5961;
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+  margin: 0;
+}
+
+body {
+  min-height: 100vh;
+  background-image: url("./assets/fashion-background.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: repeat;
+  background-attachment: fixed;
+}

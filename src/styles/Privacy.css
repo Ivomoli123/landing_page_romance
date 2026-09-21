@@ -1,0 +1,101 @@
+.policy-page{
+    max-width: 1200px;
+    margin: 50px auto;
+    padding: 40px 30px;
+    background-color: #FCD6D4;
+    border-radius: 20px;
+    color: #8f4f55;
+    font-family: 'Oswald', sans-serif;
+    box-shadow: 0 10px 35px rgba(143, 79, 85, 0.12);
+}
+
+.policy-title{
+    margin: 0 0 10px;
+    color: #8f4f55;
+    font-size: 2.5rem;
+    font-weight: 700;
+    text-align: center;
+}
+
+.policy-updated{
+    margin-bottom: 40px;
+    color: #8f4f55;
+    font-size: 0.95rem;
+    text-align: center;
+}
+
+.policy-section{
+    margin-bottom: 35px;
+    padding-bottom: 25px;
+    border-bottom: 1px solid rgba(143, 79, 85, 0.15);
+}
+
+.policy-section:last-child{
+    border-bottom: none;
+    margin-bottom: 0;
+}
+
+.policy-subtitle{
+    margin-bottom: 15px;
+    color: #8f4f55;
+    font-size: 1.45rem;
+    font-weight: 700;
+}
+
+.policy-text{
+    margin-bottom: 15px;
+    color:#8f4f55;
+    font-size: 1rem;
+}
+
+.policy-text strong{
+    color:#8f4f55;
+    font-weight: 700;
+}
+
+.policy-list{
+    margin: 15px 0 20px;
+    padding-left: 25px;
+    color: #8f4f55;
+}
+
+.policy-list li{
+    margin-bottom: 10px;
+    padding-left: 5px;
+}
+
+.policy-list li::marker{
+    color:#bd6e72;
+    font-weight: bold;
+}
+
+.policy-link{
+    color: #a9575e;
+    font-weight: 600;
+    text-decoration: underline;
+    transition: color 0.2s ease;
+}
+
+.policy-link:hover{
+    color:#f09195;
+}
+
+.policy-cta-button{
+    display: inline-block;
+    margin-top: 10px;
+    padding: 13px 24px;
+    background-color: #8f4f55;
+    color: white;
+    border-radius: 10px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: background-color 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.policy-cta-button:hover{
+    color: white;
+    background-color: #f09195;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 15px rgba(143, 79, 85, 0.2);
+}
+
