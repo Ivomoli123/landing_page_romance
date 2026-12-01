@@ -10,7 +10,7 @@ const Navbar = () => {
             <div className="navbar-container">
                 <Link to="/" className="navbar-logo">
                     <img src={logo} alt='Distribuidora Teresa Gaona Samaniego'/>
-                    <span>Distribuidora Autorizada Tersa Gaona Samaniego</span>
+                    <span>Distribuidora Autorizada Teresa Gaona Samaniego</span>
                 </Link>
 
                 <div className='navbar-contact'>
